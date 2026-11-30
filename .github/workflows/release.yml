@@ -247,7 +247,7 @@ jobs:
 
       - name: Publish esp_desync to the ESP Component Registry
         if: steps.token.outputs.present == 'true'
-        uses: espressif/upload-components-ci-action@355b0bb4d41e94edbec03d08c0ba0c11bbc4834d # v2
+        uses: espressif/upload-components-ci-action@073205122123ad79e79970c6048d2c57da504e57 # v2
         with:
           components: components/esp_desync
           namespace: fairen8
